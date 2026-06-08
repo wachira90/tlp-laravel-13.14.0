@@ -2,6 +2,16 @@
 
 tlp-laravel-13.14.0 PHP 8.5.7 (cli) (built: Jun  5 2026 01:13:20) (NTS)
 
+## Test Command
+
+```sh
+docker buildx build -t test:v1 . --no-cache
+
+docker run --rm -it -p 8080:8080 docker.io/library/test:v1
+
+# http://localhost:8080
+```
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
